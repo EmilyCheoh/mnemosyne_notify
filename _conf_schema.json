@@ -1,0 +1,16 @@
+{
+    "notify_on_memory_write": {
+        "description": "是否在 Mnemosyne 写入记忆时发送通知",
+        "type": "bool",
+        "hint": "启用后，每当 Mnemosyne 自动总结并写入记忆，bot 会将摘要内容和写入结果发送给你",
+        "obvious_hint": true,
+        "default": true
+    },
+    "notify_session_id": {
+        "description": "接收通知的会话 ID（留空则发送到触发记忆写入的原始会话）",
+        "type": "string",
+        "hint": "指定一个固定的会话 ID 来接收所有记忆写入通知。可以通过 /memory get_session_id 获取当前会话 ID。留空则通知发送到触发记忆写入的那个会话",
+        "obvious_hint": true,
+        "default": ""
+    }
+}

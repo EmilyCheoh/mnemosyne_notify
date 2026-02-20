@@ -1,0 +1,6 @@
+name: Mnemosyne_记忆写入通知
+desc: Mnemosyne 记忆写入通知插件 - 当 Mnemosyne 自动总结并写入记忆时，将摘要内容和写入结果发送给用户
+help: 自动监听 Mnemosyne 记忆写入，无需手动操作
+version: v1.0.0
+author: Felis Abyssalis
+repo: ""
